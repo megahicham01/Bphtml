@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Catalogue d'Artisanat</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    .section { margin-top: 20px; }
+    .caractere { margin-bottom: 15px; }
+    .caractere label { font-weight: bold; display: block; margin-bottom: 5px; }
+    .checkboxes { margin-left: 20px; }
+  </style>
+</head>
+<body>
+
+  <h2>Choisissez un groupe d’artisanat</h2>
+  <select id="groupeSelect">
+    <option value="">-- Sélectionnez un groupe --</option>
+  </select>
+
+  <div id="formContainer" class="section"></div>
+
+  <script>
+    const data = {
+      "Bois et Sculpture": {
+        "les types d'arisanat dans le groupe": [
+          "Menuiserie traditionnelle",
+          "Sculpture sur bois",
+          "Marqueterie",
+          "Ébénisterie"
+        ],
+        "Caractères": {
+          "Type de bois utilisé": ["Cèdre", "Chêne", "Pin", "Olivier", "Eucalyptus", "Érable", "Acajou", "Thuya", "Saule", "Hêtre", "Sciure de bois", "bois noble", "bois local", "MDF", "Noyer", "Platane", "Ébène", "Frêne", "Bouleau", "Peuplier", "Tilleul", "If", "Robinier", "Bois de palmier"],
+          "Techniques de travail": ["menuiserie manuelle", "sculpture en relief", "marqueterie", "assemblage", "tournage", "polissage"],
+          "Finitions": ["cirée", "vernissée", "peinte", "gravée"],
+          "Utilisation finale": ["mobilier", "décoration", "boiseries intérieures", "objets d’art"],
+          "Motifs et styles": ["motifs géométriques", "floraux", "arabesques", "calligraphie"]
+        }
+      },
+      "Terre, Céramique & Verre": {
+        "les types d'arisanat dans le groupe": [
+          "Mosaïque et Zellige",
+          "Poterie et céramique",
+          "Peinture et gravure sur céramique",
+          "Vitrail",
+          "Soufflage du verre"
+        ],
+        "Caractères": {
+          "Type de matériau": ["mosaïque", "zellige", "argile", "faïence", "céramique", "verre soufflé", "verre coloré", "émail", "terre cuite", "grès", "porcelaine", "sable siliceux", "kaolin", "pâte de verre", "vitrail", "pâte de quartz", "cristal", "engobe", "glaçure"],
+          "Techniques de fabrication": ["tournage", "modelage", "moulage", "cuisson", "émaillage", "peinture", "gravure", "assemblage de tesselles"],
+          "Techniques décoratives": ["peinture à la main", "gravure", "vernissage", "incrustation", "coloration au feu"],
+          "Utilisation finale": ["zellige", "vaisselle", "objets décoratifs", "vitraux", "carreaux muraux"],
+          "Motifs et styles": ["motifs géométriques", "floraux", "calligraphie", "motifs andalous-marocains"]
+        }
+      },
+      // Ajoutez ici les autres groupes...
+    };
+
+    const select = document.getElementById('groupeSelect');
+    const container = document.getElementById('formContainer');
+
+    // Remplir la liste des groupes
+    for (const groupe in data) {
+      const option = document.createElement('option');
+      option.value = groupe;
+      option.textContent = groupe;
+      select.appendChild(option);
+    }
+
+    select.addEventListener('change', () => {
+      container.innerHTML = '';
+      const selectedGroup = select.value;
+      if (!selectedGroup) return;
+
+      const groupData = data[selectedGroup];
+      
+      // Afficher les types d’artisanat
+      const typesSection = document.createElement('div');
+      typesSection.classList.add('section');
+      typesSection.innerHTML = `<h3>Types d’artisanat dans ce groupe</h3>`;
+      groupData["les types d'arisanat dans le groupe"].forEach(type => {
+        const checkbox = document.createElement('div');
+        checkbox.innerHTML = `<label><input type="checkbox" name="typeArtisanat" value="${type}"> ${type}</label>`;
+        typesSection.appendChild(checkbox);
+      });
+      container.appendChild(typesSection);
+
+      // Afficher les caractères
+      const caracteres = groupData["Caractères"];
+      for (const caractere in caracteres) {
+        const section = document.createElement('div');
+        section.classList.add('caractere');
+        const label = document.createElement('label');
+        label.textContent = caractere;
+        section.appendChild(label);
+
+        const boxContainer = document.createElement('div');
+        boxContainer.classList.add('checkboxes');
+
+        caracteres[caractere].forEach(valeur => {
+          const checkbox = document.createElement('div');
+          checkbox.innerHTML = `<label><input type="checkbox" name="${caractere}" value="${valeur}"> ${valeur}</label>`;
+          boxContainer.appendChild(checkbox);
+        });
+
+        section.appendChild(boxContainer);
+        container.appendChild(section);
+      }
+    });
+  </script>
+</body>
+</html>

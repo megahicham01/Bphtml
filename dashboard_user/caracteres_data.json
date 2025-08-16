@@ -1,0 +1,605 @@
+{
+"textile et tissage": {
+      "type_artisan": ["choisir type d'artisanat",
+      "tissage de laine",
+      "tissage de soie Sabra",
+      "tissage de soie de ver a soie",
+      "tissage Boucherouite",
+      "tissage de cheveux",
+      "broderie",
+      "tapisserie"
+      ],
+      
+      "matiere_premiere": [
+            "laine",
+            "soie Sabra",
+            "soie de ver a soie",
+            "textiles recycles",
+            "cheveux naturels",
+            "coton",
+            "fils synthetiques",
+            "lin",
+            "chanvre",
+            "jute",
+            "alpaga",
+            "cachemire",
+            "angora",
+            "mohair",
+            "coton bio",
+            "fibres de palmier",
+            "fibres de roseau",
+            "fibres de paille",
+            "fibres de palmier dattier",
+            "fibre de cactus"
+      ],
+      "techniques_de_fabrication": [
+            "tissage manuel",
+            "metier a tisser traditionnel",
+            "broderie a la main",
+            "tapisserie murale"
+      ],
+      "utilisation_finale": [
+            "vêtements",
+            "decoration interieure",
+            "accessoires",
+            "objets rituels"
+      ],
+      "fonction_Motifs_et_styles": [
+            "geometriques",
+            "floraux",
+            "traditionnels berberes",
+            "abstraits"
+      ],
+      "finitions_fonction_decorative_ou_pratique": [
+            "decorative",
+            "pratique",
+            "rituelle"
+      ]
+      
+},
+"matieres animales et ornement": {
+      "type_artisan": ["choisir type d'artisanat",
+      "Artisanat de plumes",
+      "Travail de la fourrure",
+      "Tannerie brute",
+      "Tannerie preparee",
+      "Decoration sur cuir  (matieres animales et ornement)"
+      ],
+      
+      "matiere_premiere": [
+            "plumes",
+            "fourrure",
+            "peaux brutes",
+            "peaux tannees",
+            "cuir decore",
+            "laine",
+            "poils de chevre",
+            "soie d araignee (rare)",
+            "cornes",
+            "os",
+            "ivoire (anciennement)",
+            "plumes d oiseaux migrateurs",
+            "plumes d autruche",
+            "peaux de serpent",
+            "cuir de dromadaire",
+            "peaux de mouton",
+            "crins de cheval",
+            "tendons",
+            "coquilles d escargot (ornement)"
+      ],
+      "techniques_de_fabrication": [
+            "tannage traditionnel",
+            "nettoyage",
+            "teinture",
+            "decoupe",
+            "gravure sur cuir",
+            "assemblage"
+      ],
+      "utilisation_finale": [
+            "vêtements",
+            "accessoires",
+            "objets decoratifs",
+            "elements rituels"
+      ],
+      "fonction_Motifs_et_styles": [
+            "esthetique",
+            "isolante",
+            "symbolique"
+      ],
+      "finitions_fonction_decorative_ou_pratique": [
+            "gravures",
+            "motifs geometriques",
+            "motifs floraux",
+            "ornements traditionnels"
+      ]
+      
+},
+"bois et Sculpture": {
+      "type_artisan": ["choisir type d'artisanat",
+      "Menuiserie traditionnelle",
+      "Sculpture sur bois",
+      "Marqueterie",
+      "Ebenisterie"
+      ],
+      
+      "matiere_premiere": [
+            "Cedre",
+            "Chêne",
+            "Pin",
+            "Olivier",
+            "Eucalyptus",
+            "erable",
+            "Acajou",
+            "Thuya",
+            "Saule",
+            "Hêtre",
+            "Sciure de bois",
+            "bois noble",
+            "bois local",
+            "MDF",
+            "Noyer",
+            "Platane",
+            "ebene",
+            "Frêne",
+            "Bouleau",
+            "Peuplier",
+            "Tilleul",
+            "If",
+            "Robinier",
+            "bois de palmier"
+      ],
+      "techniques_de_fabrication": [
+            "menuiserie manuelle",
+            "sculpture en relief",
+            "marqueterie",
+            "assemblage",
+            "tournage",
+            "polissage"
+      ],
+      "utilisation_finale": [
+            "mobilier",
+            "decoration",
+            "boiseries interieures",
+            "objets d art"
+      ],
+      "fonction_Motifs_et_styles": [
+            "motifs geometriques",
+            "floraux",
+            "arabesques",
+            "calligraphie"
+      ],
+      "finitions_fonction_decorative_ou_pratique": [
+            "ciree",
+            "vernissee",
+            "peinte",
+            "gravee"
+      ]
+      
+},
+"terre Ceramique et Verre": {
+      "type_artisan": ["choisir type d'artisanat",
+      "Mosaique et Zellige",
+      "Poterie et ceramique",
+      "Peinture et gravure sur ceramique",
+      "Vitrail",
+      "Soufflage du verre"
+      ],
+      
+      "matiere_premiere": [
+            "mosaique",
+            "zellige",
+            "argile",
+            "faience",
+            "ceramique",
+            "verre souffle",
+            "verre colore",
+            "email",
+            "terre cuite",
+            "gres",
+            "porcelaine",
+            "sable siliceux",
+            "kaolin",
+            "pâte de verre",
+            "vitrail",
+            "pâte de quartz",
+            "cristal",
+            "engobe",
+            "glaçure"
+      ],
+      "techniques_de_fabrication": [
+            "tournage",
+            "modelage",
+            "moulage",
+            "cuisson",
+            "emaillage",
+            "peinture",
+            "gravure",
+            "assemblage de tesselles"
+      ],
+      "utilisation_finale": [
+            "peinture a la main",
+            "gravure",
+            "vernissage",
+            "incrustation",
+            "coloration au feu"
+      ],
+      "fonction_Motifs_et_styles": [
+            "zellige",
+            "vaisselle",
+            "objets decoratifs",
+            "vitraux",
+            "carreaux muraux"
+      ],
+      "finitions_fonction_decorative_ou_pratique": [
+            "motifs geometriques",
+            "floraux",
+            "calligraphie",
+            "motifs andalous-marocains"
+      ]
+      
+},"Metal et Forgerie": {
+      "type_artisan": ["choisir type d'artisanat",
+      "Forge traditionnelle",
+      "Gravure sur metal",
+      "Bijouterie",
+      "Fabrication d ustensiles en cuivre",
+      "Fabrication d ustensiles en argent",
+      "Sculpture metallique",
+      "Fabrication d armes decoratives"
+      ],
+      
+      "matiere_premiere": [
+            "fer",
+            "cuivre",
+            "argent",
+            "laiton",
+            "bronze",
+            "acier",
+            "or (bijouterie)",
+            "etain",
+            "plomb",
+            "aluminium",
+            "zinc",
+            "cobalt",
+            "nickel",
+            "titane",
+            "platine",
+            "palladium"
+      ],
+      "techniques_de_fabrication": [
+            "forge a chaud",
+            "martelage",
+            "soudure",
+            "moulage",
+            "gravure",
+            "ciselure",
+            "fonte",
+            "filigrane"
+      ],
+      "utilisation_finale": [
+            "bijoux",
+            "ustensiles",
+            "armes decoratives",
+            "sculptures",
+            "objets utilitaires et decoratifs"
+      ],
+      "fonction_Motifs_et_styles": [
+            "motifs geometriques",
+            "floraux",
+            "calligraphie",
+            "motifs berberes et andalous"
+      ],
+      "finitions_fonction_decorative_ou_pratique": [
+            "gravure a la main",
+            "incrustation",
+            "polissage",
+            "dorure",
+            "niellage"
+      ]
+      
+},
+"artisanat du cuir": {
+      "type_artisan": ["choisir type d'artisanat",
+      "Confection de vêtements en cuir",
+      "Fabrication de chaussures en cuir",
+      "Fabrication de sacs en cuir",
+      "Fabrication de ceintures en cuir"
+      ],
+      
+      "matiere_premiere": [
+            "cuir naturel",
+            "cuir tanne vegetal",
+            "cuir teint",
+            "cuir recycle",
+            "cuir de chevre",
+            "cuir de mouton",
+            "cuir de dromadaire",
+            "cuir de vache",
+            "cuir verni",
+            "cuir suede",
+            "cuir gras",
+            "cuir bouilli",
+            "cuir cordovan",
+            "cuir d autruche",
+            "cuir exotique (serpent)",
+            "cuir exotique (crocodile)"
+      ],
+      "techniques_de_fabrication": [
+            "coupe",
+            "couture manuelle",
+            "couture machine",
+            "collage",
+            "moulage"
+      ],
+      "utilisation_finale": [
+            "vêtements",
+            "accessoires",
+            "objets decoratifs",
+            "elements rituels"
+      ],
+      "fonction_Motifs_et_styles": [
+            "gravure",
+            "embossage",
+            "peinture sur cuir",
+            "incrustation",
+            "perforation"
+      ],
+      "finitions_fonction_decorative_ou_pratique": [
+            "vêtements en cuir",
+            "chaussures en cuir",
+            "sacs en cuir",
+            "ceintures en cuir"
+      ]
+      
+},"matieres naturelles et recyclage": {
+      "type_artisan": ["choisir type d'artisanat",
+      "Art du recyclage",
+      "Artisanat de paille, palmier et roseau",
+      "Fabrication de paniers",
+      "Fabrication de nattes",
+      "Fabrication de cordes artisanales"
+      ],
+      
+      "matiere_premiere": [
+            "paille",
+            "palmier",
+            "roseau",
+            "fibres vegetales",
+            "materiaux recycles (papier, tissu, plastique)",
+            "osier",
+            "jonc",
+            "raphia",
+            "jute",
+            "chanvre",
+            "coton recycle",
+            "laine recyclee",
+            "cuir recycle",
+            "bois recycle",
+            "coquillages",
+            "feuilles sechees",
+            "fibres de palmier dattier"
+      ],
+      "techniques_de_fabrication": [
+            "tressage",
+            "vannerie",
+            "tissage",
+            "nouage",
+            "tricotage"
+      ],
+      "utilisation_finale": [
+            "vêtements",
+            "decoration interieure",
+            "accessoires",
+            "objets rituels",
+            "paniers",
+            "nattes",
+            "cordes",
+            "objets decoratifs"
+      ],
+      "fonction_Motifs_et_styles": [
+            "motifs geometriques",
+            "naturels",
+            "simples"
+      ],
+      "finitions_fonction_decorative_ou_pratique": [
+            "utilitaire (rangement, transport)",
+            "decoratif",
+            "ecologique"
+      ]
+      
+},"decoration et art visuel": {
+      "type_artisan": ["choisir type d'artisanat",
+      "Peinture et decoration",
+      "Sculpture sur pierre et plâtre",
+      "Decoration de bougies"
+      ],
+      
+      "matiere_premiere": [
+            "pierre",
+            "plâtre",
+            "cire",
+            "bois",
+            "peinture",
+            "cire de bougie",
+            "toile",
+            "pigments naturels",
+            "argile",
+            "verre",
+            "metal",
+            "textile",
+            "resine",
+            "encre",
+            "dorure",
+            "mosaique",
+            "zellige",
+            "terre cuite",
+            "verre colore",
+            "papier mâche",
+            "tissus decoratifs"
+      ],
+      "techniques_de_fabrication": [
+            "peinture",
+            "sculpture",
+            "gravure",
+            "modelage",
+            "decoration manuelle"
+      ],
+      "utilisation_finale": [
+            "decoration interieure",
+            "accessoires",
+            "objets rituels",
+            "paniers",
+            "nattes",
+            "cordes",
+            "objets decoratifs"
+      ],
+      "fonction_Motifs_et_styles": [
+            "decoratif",
+            "rituel",
+            "artistique"
+      ],
+      "finitions_fonction_decorative_ou_pratique": [
+            "motifs floraux",
+            "geometriques",
+            "abstraits",
+            "traditionnels"
+      ]
+      
+},"cosmetiques et parfumerie": {
+      "type_artisan": ["choisir type d'artisanat",
+      "Fabrication d'Aker Fassi",
+      "Fabrication de Siwak",
+      "Fabrication du Kohl",
+      "Fabrication de parfums",
+      "Fabrication d'encens",
+      "Fabrication d'eau de rose",
+      "Fabrication d'eau de fleur d'oranger",
+      "FabricationEncens de harmel",
+      "FabricationEncens Jawi"
+      ],
+      
+      "matiere_premiere": [ 
+            "Aker Fassi",
+            "Siwak",
+            "Kohl",
+            "parfums",
+            "encens",
+            "eau de rose",
+            "eau de fleur d oranger",
+            "encens harmel",
+            "encens Jawi",
+            "huile d argan",
+            "huile de figue de barbarie",
+            "savon noir",
+            "ghassoul",
+            "henne",
+            "eau de melisse",
+            "huile essentielle de menthe",
+            "huile essentielle d eucalyptus",
+            "beurre de karite",
+            "cires naturelles",
+            "poudres vegetales",
+            "eaux florales",
+            "lotions tonifiantes",
+            "parfum solide"
+      ],
+      "techniques_de_fabrication": [ 
+            "maceration",
+            "distillation",
+            "broyage",
+            "melange",
+            "sechage",
+            "infusion"
+      ],
+      "utilisation_finale": [
+            "cosmetiques",
+            "soins personnels",
+            "parfumerie",
+            "rituels",
+            "purification"
+      ],
+      "fonction_Motifs_et_styles": [
+            "cosmetiques",
+            "soins personnels",
+            "parfumerie",
+            "rituels",
+            "purification"
+      ],
+      "finitions_fonction_decorative_ou_pratique": [
+            "poudres",
+            "liquides",
+            "pastilles",
+            "bâtons",
+            "huiles"
+      ]
+      
+},"produits alimentaires traditionnels": {
+      "type_artisan": ["choisir type d'artisanat",
+      "Pâtisserie traditionnelle",
+      "Production de miel et huiles naturelles",
+      "Fabrication de conserves traditionnelles",
+      "Fabrication de viande sechee"
+      ],
+      
+      "matiere_premiere": [
+            "pâtisserie traditionnelle",
+            "miel",
+            "huiles naturelles",
+            "conserves",
+            "viande sechee",
+            "olives",
+            "argan",
+            "dattes",
+            "couscous",
+            "tajine",
+            "harira",
+            "figues seches",
+            "amandes",
+            "olives marinees",
+            "pastilla",
+            "the a la menthe",
+            "msemen",
+            "baghrir",
+            "zaalouk",
+            "rghaif",
+            "sellou",
+            "beurre clarifie (smen)",
+            "loukoum",
+            "halwa",
+            "chebakia",
+            "bocaux de legumes fermentes",
+            "jus naturels",
+            "confitures artisanales",
+            "epices traditionnelles"
+      ],
+      "techniques_de_fabrication": [
+            "cuisson",
+            "sechage",
+            "conservation",
+            "fermentation",
+            "pressage"
+      ],
+      "utilisation_finale": [
+            "gâteaux",
+            "confitures",
+            "sirops",
+            "viandes sechees",
+            "huiles",
+            "conserves en bocaux"
+      ],
+      "fonction_Motifs_et_styles": [
+            "alimentation",
+            "alimentation festive",
+            "nutrition",
+            "medecine traditionnelle"
+      ],
+      "finitions_fonction_decorative_ou_pratique": [
+            "gâteaux",
+            "confitures",
+            "sirops",
+            "viandes sechees",
+            "huiles",
+            "conserves en bocaux"
+      ]
+      }
+}
